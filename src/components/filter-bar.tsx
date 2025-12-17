@@ -70,7 +70,7 @@ export function FilterBar({
             </Select>
           </div>
 
-          {/* User Filter */}
+          {/*Filtro de usuario */}
           <div>
             <label className="text-sm font-medium text-foreground mb-2 block">
               Usuario
@@ -90,7 +90,7 @@ export function FilterBar({
             </Select>
           </div>
 
-          {/* Search */}
+          {/*Filtro de busqueda */}
           <div>
             <label className="text-sm font-medium text-foreground mb-2 block">
               Buscar
@@ -106,7 +106,7 @@ export function FilterBar({
             </div>
           </div>
 
-          {/* Clear Filters */}
+          {/* Boton para limpiar filtros */}
           <div className="flex items-end">
             <Button
               variant="outline"
