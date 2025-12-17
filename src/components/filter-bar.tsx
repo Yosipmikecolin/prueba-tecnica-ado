@@ -70,7 +70,7 @@ export function FilterBar({
             </Select>
           </div>
 
-          {/*Filtro de usuario */}
+          {/* Filtro de usuario */}
           <div>
             <label className="text-sm font-medium text-foreground mb-2 block">
               Usuario
@@ -90,7 +90,7 @@ export function FilterBar({
             </Select>
           </div>
 
-          {/*Filtro de busqueda */}
+          {/* Filtro de busqueda */}
           <div>
             <label className="text-sm font-medium text-foreground mb-2 block">
               Buscar
